@@ -4,28 +4,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home - Jesica Ostoich</title>
-    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="sidebar">
-        <a href="#">
-            <i class="fa-solid fa-house fa-s" style="color: #f6f6f6;"></i>
-            <span class="label">Home</span>
-        </a>
-        <a href="#"><i class="fa-solid fa-user" style="color: #f6f6f6;"></i><span class="label">About me</span></a>
-        <a href="#"><i class="fa-solid fa-briefcase" style="color: #f6f6f6;"></i><span class="label">Latest projects</span></a>
-        <a href="#"><i class="fa-solid fa-phone" style="color: #f6f6f6;"></i><span class="label">Contact me</span></a>
-      </div>
+    <nav class="sidebar" aria-label="Main navigation">
+        <a href="index.html" class="active"><i class="fa-solid fa-house"></i><span class="label">Home</span></a>
+        <a href="about.html"><i class="fa-solid fa-user"></i><span class="label">About me</span></a>
+        <a href="projects.html"><i class="fa-solid fa-briefcase"></i><span class="label">Latest projects</span></a>
+        <a href="contact.html"><i class="fa-solid fa-envelope"></i><span class="label">Contact me</span></a>
+    </nav>
+
     <main class="main-content">
         <section class="content-section">
             <div class="intro-layout">
-                    
-                    <h1>Authenticity. Lean mindset. Real impact.</h1>
-                    
+                <div id="title">
+                    <h1><span>Hi, I'm </span>Jesica Ostoich!</h1>
+                </div>
+                <div id="description">
+                    <h2>QUALITY SOFTWARE ENGINEER</h2>
+                </div>
+                <p class="tagline">Authenticity. Lean mindset. Real impact.</p>
             </div>
         </section>
-        
+
+        <section class="hero">
+            <a href="contact.html" class="btn-portfolio">Contact me</a>
+            <a href="projects.html" class="btn-portfolio">View portfolio →</a>
+            <div class="icons-container">
+                <ul class="icons-list">
+                    <li class="icon-item">
+                        <a href="https://www.linkedin.com/in/ostoichjesica/" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/icons/linkedin.png" alt="LinkedIn profile" class="icon-image">
+                        </a>
+                    </li>
+                    <li class="icon-item">
+                        <a href="https://github.com/jesiostoich" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/icons/github.png" alt="GitHub profile" class="icon-image">
+                        </a>
+                    </li>
+                    <li class="icon-item">
+                        <a href="contact.html">
+                            <img src="assets/icons/mail.png" alt="Contact me" class="icon-image">
+                        </a>
+                    </li>
+                    <li class="icon-item">
+                        <a href="assets/files/cv-jesica-ostoich.pdf" download class="download-cv">
+                            <img src="assets/images/resume.png" alt="Download resume" class="icon-image">
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">
@@ -33,4 +63,3 @@
     </footer>
 </body>
 </html>
-
