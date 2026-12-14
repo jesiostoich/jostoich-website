@@ -721,3 +721,209 @@ ul {
         flex: 1 1 100%;
     }
 }
+
+/* =========================================================
+   Projects — featured cards (synced from LinkedIn)
+   ========================================================= */
+.featured-projects {
+    display: grid;
+    gap: var(--space-lg);
+}
+
+.feature-card {
+    padding: 0;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+}
+
+.feature-card:hover {
+    transform: none;
+}
+
+.feature-media {
+    display: block;
+    align-self: start;
+    position: sticky;
+    top: var(--space-lg);
+    margin: var(--space-lg) 0 var(--space-lg) var(--space-lg);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-card);
+}
+
+.feature-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform var(--transition);
+}
+
+.feature-media:hover img {
+    transform: scale(1.02);
+}
+
+.feature-body {
+    padding: var(--space-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.feature-body h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0;
+}
+
+.feature-body h4 {
+    font-family: var(--font-body);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    margin-top: var(--space-xs);
+}
+
+.feature-subtitle {
+    color: var(--accent-hover);
+    font-weight: 600;
+    margin-top: -0.4rem;
+}
+
+.feature-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.25rem 0.7rem;
+    border-radius: var(--radius-pill);
+    font-weight: 600;
+}
+
+.status i {
+    font-size: 0.5rem;
+}
+
+.status-dev {
+    background: rgba(237, 189, 58, 0.14);
+    color: var(--accent-gold);
+}
+
+.status-live {
+    background: var(--accent-soft);
+    color: var(--accent-hover);
+}
+
+.feature-body details {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: var(--space-sm) var(--space-md);
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.feature-body summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.step-list {
+    counter-reset: step;
+    display: grid;
+    gap: var(--space-xs);
+    margin-top: var(--space-sm);
+    list-style: none;
+    padding: 0;
+}
+
+.step-list li {
+    counter-increment: step;
+    display: grid;
+    grid-template-columns: 1.75rem 1fr;
+    column-gap: var(--space-xs);
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.step-list li::before {
+    content: counter(step);
+    grid-row: span 2;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--accent-soft);
+    color: var(--accent-hover);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.step-list strong {
+    display: block;
+    color: var(--text);
+}
+
+.results {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-xs);
+}
+
+.result {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: var(--space-sm);
+    border-radius: 12px;
+    background: var(--accent-soft);
+}
+
+.result-value {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--accent-gold);
+}
+
+.result-label {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.35;
+}
+
+.feature-card .tags {
+    margin-top: var(--space-xs);
+}
+
+.footnote {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+@media (max-width: 1000px) {
+    .feature-card {
+        grid-template-columns: 1fr;
+    }
+    .feature-media {
+        position: static;
+        margin: var(--space-md) var(--space-md) 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .results {
+        grid-template-columns: 1fr;
+    }
+}
