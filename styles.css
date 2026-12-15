@@ -723,6 +723,45 @@ ul {
 }
 
 /* =========================================================
+   Language switch (EN / ES)
+   ========================================================= */
+.lang-switch {
+    position: fixed;
+    z-index: 11;
+    top: 16px;
+    right: 16px;
+    display: flex;
+    gap: 2px;
+    padding: 4px;
+    border-radius: var(--radius-pill);
+    background: rgba(28, 25, 23, 0.75);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-card);
+}
+
+.lang-switch a {
+    padding: 0.3rem 0.75rem;
+    border-radius: var(--radius-pill);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+}
+
+.lang-switch a:hover,
+.lang-switch a:focus-visible {
+    color: var(--text);
+    background: var(--surface-hover);
+}
+
+.lang-switch a.active {
+    background: var(--accent-soft);
+    color: var(--accent-hover);
+}
+
+/* =========================================================
    Projects — featured cards (synced from LinkedIn)
    ========================================================= */
 .featured-projects {

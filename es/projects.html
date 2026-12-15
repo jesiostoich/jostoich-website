@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos · Jesica Ostoich</title>
+    <meta name="description" content="Últimos proyectos de Jesica Ostoich: AI QA Engineering Assistant, Test Plan Automation Agent y más.">
+    <meta property="og:title" content="Proyectos · Jesica Ostoich">
+    <meta property="og:description" content="Últimos proyectos de Jesica Ostoich: AI QA Engineering Assistant, Test Plan Automation Agent y más.">
+    <meta property="og:type" content="website">
+    <link rel="alternate" hreflang="en" href="https://jesiostoich.github.io/jostoich-website/projects.html">
+    <link rel="alternate" hreflang="es" href="https://jesiostoich.github.io/jostoich-website/es/projects.html">
+    <link rel="alternate" hreflang="x-default" href="https://jesiostoich.github.io/jostoich-website/projects.html">
+    <link rel="icon" type="image/png" href="../assets/icons/code.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <nav class="sidebar" aria-label="Navegación principal">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i><span class="label">Inicio</span></a>
+        <a href="about.html"><i class="fa-solid fa-user" aria-hidden="true"></i><span class="label">Sobre mí</span></a>
+        <a href="projects.html" class="active" aria-current="page"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span class="label">Proyectos</span></a>
+        <a href="contact.html"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span class="label">Contacto</span></a>
+    </nav>
+
+
+    <nav class="lang-switch" aria-label="Idioma">
+        <a href="../projects.html" hreflang="en" lang="en">EN</a>
+        <a href="projects.html" hreflang="es" lang="es" class="active" aria-current="true">ES</a>
+    </nav>
+
+    <main class="main-content">
+
+        <section class="page-header">
+            <p class="eyebrow">Portfolio</p>
+            <h1>Últimos proyectos</h1>
+            <p>Herramientas que construí para que el trabajo de QA sea más rápido, inteligente y disfrutable.</p>
+        </section>
+
+        <section class="featured-projects" aria-label="Proyectos destacados">
+            <article class="card feature-card">
+                <a href="../assets/images/projects/ai-qa-assistant.jpg" class="feature-media" target="_blank" rel="noopener">
+                    <img src="../assets/images/projects/ai-qa-assistant.jpg" alt="Diagrama de la arquitectura modular del AI QA Engineering Assistant: las entradas pasan por capas de datos y ML, NLP y LLM sobre una plataforma común" width="1280" height="720" loading="lazy">
+                </a>
+                <div class="feature-body">
+                    <div class="feature-meta">
+                        <span class="status status-dev"><i class="fa-solid fa-circle" aria-hidden="true"></i> En desarrollo activo</span>
+                        <span class="date">dic. 2026 – actualidad</span>
+                    </div>
+                    <h3>AI QA Engineering Assistant</h3>
+                    <p class="feature-subtitle">Toolkit de ML y LLM para equipos de QA</p>
+                    <p>Asistente de IA que ayuda a los equipos de QA a priorizar, generar y analizar pruebas, combinando Machine Learning, NLP e IA generativa en una única plataforma modular.</p>
+
+                    <h4>El desafío</h4>
+                    <p>Los equipos de QA dedican gran parte de su tiempo a clasificar bugs, perseguir tests inestables y escribir casos de prueba a mano, mientras la información útil queda enterrada en reportes de bugs, resultados de CI y documentación.</p>
+
+                    <details>
+                        <summary>Arquitectura: 8 módulos, construidos de forma incremental</summary>
+                        <ol class="step-list">
+                            <li><strong>Bug Insights</strong> análisis exploratorio de tendencias de bugs y de los módulos más frágiles</li>
+                            <li><strong>Bug Triage</strong> modelos de ML que predicen la severidad y el componente de cada bug</li>
+                            <li><strong>Flaky Detector</strong> detección de anomalías para encontrar tests inestables en CI</li>
+                            <li><strong>Smart Classifier</strong> Transformer con fine-tuning para clasificar bugs</li>
+                            <li><strong>Test Case Generator</strong> de historias de usuario a casos de prueba (Gherkin o pytest)</li>
+                            <li><strong>QA Knowledge RAG</strong> chat sobre la documentación del proyecto y los tests existentes</li>
+                            <li><strong>PR Review Agent</strong> revisa pull requests y sugiere los tests que faltan</li>
+                            <li><strong>Platform</strong> API, interfaz de usuario, contenedores, CI/CD y evaluación de LLM</li>
+                        </ol>
+                    </details>
+
+                    <h4>Enfoque</h4>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i>Primero los datos, después lo generativo: cada módulo se apoya en la capa anterior</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i>Evaluación incorporada: métricas clásicas de ML, sets de prueba para LLM y LLM-as-judge</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i>IA responsable: sesgo, explicabilidad y privacidad en cada etapa</li>
+                    </ul>
+
+                    <ul class="tags" aria-label="Construido con">
+                        <li class="tag">Python</li>
+                        <li class="tag">Pandas</li>
+                        <li class="tag">scikit-learn</li>
+                        <li class="tag">PyTorch</li>
+                        <li class="tag">Hugging Face</li>
+                        <li class="tag">LLM APIs</li>
+                        <li class="tag">ChromaDB / pgvector</li>
+                        <li class="tag">FastAPI</li>
+                        <li class="tag">Streamlit</li>
+                        <li class="tag">Docker</li>
+                        <li class="tag">GitHub Actions</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="card feature-card">
+                <a href="../assets/images/projects/test-plan-agent.jpg" class="feature-media" target="_blank" rel="noopener">
+                    <img src="../assets/images/projects/test-plan-agent.jpg" alt="Diagrama conceptual del flujo del Test Plan Automation Agent, desde el disparador en Jira hasta la notificación en Slack" width="1280" height="720" loading="lazy">
+                </a>
+                <div class="feature-body">
+                    <div class="feature-meta">
+                        <span class="status status-live"><i class="fa-solid fa-circle" aria-hidden="true"></i> En uso</span>
+                        <span class="date">dic. 2025 – actualidad</span>
+                    </div>
+                    <h3>Test Plan Automation Agent</h3>
+                    <p class="feature-subtitle">Flujo de QA impulsado por IA</p>
+                    <p>Agente con IA que automatiza la creación, el formato y la distribución de planes de prueba, aplicando buenas prácticas de QA Engineering en equipos ágiles.</p>
+
+                    <h4>El desafío</h4>
+                    <p>Escribir, documentar y compartir un plan de pruebas para cada cambio es un trabajo repetitivo y lento que aleja a los QA de lo que realmente importa: probar.</p>
+
+                    <details>
+                        <summary>Cómo funciona</summary>
+                        <ol class="step-list">
+                            <li><strong>Disparador</strong> los cambios en issues de Jira inician el flujo</li>
+                            <li><strong>Control y filtrado</strong> solo avanzan los eventos relevantes, evitando ruido y duplicados</li>
+                            <li><strong>AI Test Plan Generator</strong> la IA generativa analiza los requerimientos y genera un plan de pruebas estructurado (alcance, escenarios y casos de prueba)</li>
+                            <li><strong>ADF Optimization Layer</strong> el resultado se adapta a Atlassian Document Format para que se vea bien en Jira y Confluence</li>
+                            <li><strong>Notificación al equipo</strong> el plan se publica y se avisa al equipo por Slack</li>
+                        </ol>
+                    </details>
+
+                    <h4>Resultados</h4>
+                    <div class="results">
+                        <div class="result"><span class="result-value">~80%</span><span class="result-label">menos tiempo creando, documentando y compartiendo planes de prueba</span></div>
+                        <div class="result"><span class="result-value"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span><span class="result-label">Planes de prueba consistentes y estandarizados en cada sprint</span></div>
+                        <div class="result"><span class="result-value"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span><span class="result-label">Más tiempo para testing exploratorio y de alto valor</span></div>
+                    </div>
+
+                    <ul class="tags" aria-label="Construido con">
+                        <li class="tag">n8n</li>
+                        <li class="tag">IA generativa (LLMs)</li>
+                        <li class="tag">Jira</li>
+                        <li class="tag">Confluence</li>
+                        <li class="tag">Slack</li>
+                    </ul>
+                    <p class="footnote">El diagrama muestra el flujo conceptual; los detalles de implementación se omiten de forma intencional.</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="cta">
+            <h2>Más en GitHub</h2>
+            <p>Explorá mi código, mis experimentos y mis proyectos de automatización.</p>
+            <div class="btn-group">
+                <a href="https://github.com/jesiostoich" class="btn btn-primary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Visitá mi GitHub</a>
+                <a href="contact.html" class="btn btn-outline">Contactame</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <p>&copy; 2026 Jesica Ostoich · Quality Software Engineer</p>
+            <div class="social-links">
+                    <a href="https://www.linkedin.com/in/ostoichjesica/" class="icon-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/jesiostoich" class="icon-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:ostoichjesica@gmail.com?subject=Hola%20desde%20tu%20portfolio" class="icon-link" aria-label="Enviar un email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://wa.me/5492474685729?text=%C2%A1Hola%20Jesica!%20Vi%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20hablar." class="icon-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
